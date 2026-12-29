@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[zaikan](https://github.com/hs-yuan/zaikan-mcp)** - Remote Streamable HTTP MCP server (24 tools) for pay-as-you-go AI image generation, editing, background/watermark removal, sketch-to-video planning, and video generation with upfront quotes and free test keys.
 
 ## Clients
 
